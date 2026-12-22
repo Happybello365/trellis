@@ -1006,3 +1006,6 @@ MIT — see [LICENSE](./LICENSE) for the full text.
 
 <!-- handsoff-issue-905 -->
 - #905: `trellis init` sends milestones in the wrong format
+
+<!-- handsoff-issue-906 -->
+- #906: `--dry-run` still requires the `stellar` binary

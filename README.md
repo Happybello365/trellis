@@ -1004,8 +1004,5 @@ MIT — see [LICENSE](./LICENSE) for the full text.
 <!-- handsoff-issue-768 -->
 - #768: Indexer `/events` paging with `beforeLedger` drops events in the boundary ledger
 
-<!-- handsoff-issue-905 -->
-- #905: `trellis init` sends milestones in the wrong format
-
-<!-- handsoff-issue-906 -->
-- #906: `--dry-run` still requires the `stellar` binary
+<!-- handsoff-issue-891 -->
+- #891: Finding a milestone token loads the whole agreement
